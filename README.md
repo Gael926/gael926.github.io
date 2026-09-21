@@ -2,7 +2,7 @@
 
 Bienvenue sur le dépôt de mon portfolio professionnel. Ce site est conçu pour présenter mes projets, mes compétences techniques en IA & Data, ainsi que mon parcours d'étudiant ingénieur.
 
-### [Accéder au site](https://gael926.github.io/portfolio-gael-le-reun/)
+### [Accéder au site](https://gael926.github.io/)
 
 ---
 
