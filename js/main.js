@@ -195,6 +195,15 @@ function applyTranslations(lang) {
     }
   });
 
+  // Attribute-only translations (icon buttons: aria-label + tooltip)
+  document.querySelectorAll('[data-i18n-label]').forEach(el => {
+    const key = el.getAttribute('data-i18n-label');
+    if (langData[key]) {
+      el.setAttribute('aria-label', langData[key]);
+      el.setAttribute('title', langData[key]);
+    }
+  });
+
   const pageTitle = document.querySelector('title[data-i18n]');
   if (pageTitle) {
     const key = pageTitle.getAttribute('data-i18n');
@@ -283,3 +292,44 @@ function updateThemeIcons() {
 
 window.toggleTheme = toggleTheme;
 window.updateThemeIcons = updateThemeIcons;
+
+// --- Copy buttons (contact) ---
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy-btn');
+  if (!btn) return;
+  const value = btn.dataset.copy;
+  try {
+    await navigator.clipboard.writeText(value);
+  } catch (err) {
+    // Fallback for browsers without the async Clipboard API (or non-secure contexts)
+    const area = document.createElement('textarea');
+    area.value = value;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand('copy');
+    area.remove();
+  }
+
+  const langData = (typeof translations !== 'undefined' && translations[currentLang]) || {};
+  if (!btn.classList.contains('copied')) btn._label = btn.getAttribute('aria-label');
+  btn.classList.add('copied');
+  btn.setAttribute('aria-label', langData.copy_done || 'Copié');
+  btn.setAttribute('title', langData.copy_done || 'Copié');
+  btn.innerHTML = '<i data-lucide="check" class="w-3 h-3"></i>';
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+
+  clearTimeout(btn._copyTimer);
+  btn._copyTimer = setTimeout(() => {
+    // Label in the current language (it may have changed while the check mark was shown)
+    const now = (typeof translations !== 'undefined' && translations[currentLang]) || {};
+    const label = now[btn.dataset.i18nLabel] || btn._label;
+    btn.classList.remove('copied');
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('title', label);
+    btn.innerHTML = '<i data-lucide="copy" class="w-3 h-3"></i>';
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+  }, 1500);
+});

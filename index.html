@@ -67,14 +67,14 @@
   </script>
 
   <!-- Custom Styles -->
-  <link href="css/style.css?v=5" rel="stylesheet" />
+  <link href="css/style.css?v=6" rel="stylesheet" />
 
   <!-- Icons -->
   <script src="https://unpkg.com/lucide@0.395.0" defer></script>
 
   <!-- App Scripts -->
-  <script src="js/translations.js?v=5" defer></script>
-  <script src="js/main.js?v=5" defer></script>
+  <script src="js/translations.js?v=6" defer></script>
+  <script src="js/main.js?v=6" defer></script>
   <script src="js/components.js?v=5" defer></script>
 </head>
 
@@ -706,6 +706,38 @@
             </div>
           </article>
 
+          <!-- ②b Android Malware — wide -->
+          <article class="bento-card bento-card-wide bento-wide group animate-on-scroll" style="transition-delay:110ms">
+            <div class="media hidden sm:block">
+              <img src="assets/img/projects/project-android-malware.webp" alt="Android Malware Detection" width="600"
+                height="460" loading="lazy" />
+            </div>
+            <div class="body">
+              <div class="flex items-center gap-2.5 mb-1">
+                <div class="card-icon" style="width:34px;height:34px;border-radius:10px;">
+                  <i data-lucide="smartphone" class="w-4 h-4"></i>
+                </div>
+                <h3 class="font-bold text-base card-title" data-i18n="project_android_title">
+                  Détection Malware Android
+                </h3>
+              </div>
+              <p class="text-xs leading-relaxed card-desc line-clamp-3" data-i18n="project_android_desc">
+                Le modèle détecte-t-il des malwares jamais vus ? 2,6M flux réseau, split groupé par session,
+                ablation de variables.
+              </p>
+              <div class="flex flex-wrap gap-1.5 my-2 mt-auto">
+                <span class="tag-inline">LightGBM</span>
+                <span class="tag-inline">XGBoost</span>
+                <span class="tag-inline">Cybersécurité</span>
+                <a href="https://github.com/Gael926/ml-android-malware-detection" target="_blank" rel="noopener"
+                  class="btn-gh" aria-label="Voir le code source du projet Détection Malware Android sur GitHub"
+                  data-i18n="project_button_github">
+                  <i data-lucide="github" class="w-3 h-3"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
           <!-- ③ Credit Scoring — std -->
           <article class="bento-card bento-card-std bento-std group animate-on-scroll" style="transition-delay:140ms">
             <div class="flex items-center gap-2.5 mb-1">
@@ -1071,54 +1103,72 @@
         </div>
 
         <div class="flex flex-wrap justify-center gap-8 md:gap-12">
-          <a href="mailto:lereungael@gmail.com"
-            class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">
-            <div
-              class="w-12 h-12 rounded-full flex items-center justify-center border border-blue-200 bg-blue-50 group-hover:border-blue-300 group-hover:bg-blue-100 transition-all">
-              <i data-lucide="mail" class="w-5 h-5 text-blue-600 group-hover:text-blue-700"></i>
-            </div>
-            <div class="text-center">
-              <p class="font-semibold text-gray-900 text-sm" data-i18n="contact_email_label">
-                Email
-              </p>
-              <p class="text-xs text-gray-600 group-hover:text-blue-600 transition-colors">
-                lereungael@gmail.com
-              </p>
-            </div>
-          </a>
+          <div class="contact-item">
+            <a href="mailto:lereungael@gmail.com"
+              class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">
+              <div
+                class="w-12 h-12 rounded-full flex items-center justify-center border border-blue-200 bg-blue-50 group-hover:border-blue-300 group-hover:bg-blue-100 transition-all">
+                <i data-lucide="mail" class="w-5 h-5 text-blue-600 group-hover:text-blue-700"></i>
+              </div>
+              <div class="text-center">
+                <p class="font-semibold text-gray-900 text-sm" data-i18n="contact_email_label">
+                  Email
+                </p>
+                <p class="text-xs text-gray-600 group-hover:text-blue-600 transition-colors">
+                  lereungael@gmail.com
+                </p>
+              </div>
+            </a>
+            <button type="button" class="copy-btn" data-copy="lereungael@gmail.com" data-i18n-label="copy_email"
+              aria-label="Copier l'adresse email" title="Copier l'adresse email">
+              <i data-lucide="copy" class="w-3 h-3"></i>
+            </button>
+          </div>
 
-          <a href="tel:+33615075866"
-            class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">
-            <div
-              class="w-12 h-12 rounded-full flex items-center justify-center border border-blue-200 bg-blue-50 group-hover:border-blue-300 group-hover:bg-blue-100 transition-all">
-              <i data-lucide="phone" class="w-5 h-5 text-blue-600 group-hover:text-blue-700"></i>
-            </div>
-            <div class="text-center">
-              <p class="font-semibold text-gray-900 text-sm" data-i18n="contact_phone_label">
-                Telephone
-              </p>
-              <p class="text-xs text-gray-600 group-hover:text-blue-600 transition-colors">
-                +33 6 15 07 58 66
-              </p>
-            </div>
-          </a>
+          <div class="contact-item">
+            <a href="tel:+33615075866"
+              class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">
+              <div
+                class="w-12 h-12 rounded-full flex items-center justify-center border border-blue-200 bg-blue-50 group-hover:border-blue-300 group-hover:bg-blue-100 transition-all">
+                <i data-lucide="phone" class="w-5 h-5 text-blue-600 group-hover:text-blue-700"></i>
+              </div>
+              <div class="text-center">
+                <p class="font-semibold text-gray-900 text-sm" data-i18n="contact_phone_label">
+                  Telephone
+                </p>
+                <p class="text-xs text-gray-600 group-hover:text-blue-600 transition-colors">
+                  +33 6 15 07 58 66
+                </p>
+              </div>
+            </a>
+            <button type="button" class="copy-btn" data-copy="+33 6 15 07 58 66" data-i18n-label="copy_phone"
+              aria-label="Copier le numéro" title="Copier le numéro">
+              <i data-lucide="copy" class="w-3 h-3"></i>
+            </button>
+          </div>
 
-          <a href="https://www.linkedin.com/in/gael-le-reun/" target="_blank" rel="noopener noreferrer"
-            class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">
-            <div
-              class="w-12 h-12 rounded-full flex items-center justify-center border border-blue-200 bg-blue-50 group-hover:border-blue-300 group-hover:bg-blue-100 transition-all">
-              <i data-lucide="linkedin" class="w-5 h-5 text-blue-600 group-hover:text-blue-700"></i>
-            </div>
-            <div class="text-center">
-              <p class="font-semibold text-gray-900 text-sm" data-i18n="contact_linkedin_label">
-                LinkedIn
-              </p>
-              <p class="text-xs text-gray-600 group-hover:text-blue-600 transition-colors"
-                data-i18n="contact_linkedin_view">
-                Voir mon profil
-              </p>
-            </div>
-          </a>
+          <div class="contact-item">
+            <a href="https://www.linkedin.com/in/gael-le-reun/" target="_blank" rel="noopener noreferrer"
+              class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">
+              <div
+                class="w-12 h-12 rounded-full flex items-center justify-center border border-blue-200 bg-blue-50 group-hover:border-blue-300 group-hover:bg-blue-100 transition-all">
+                <i data-lucide="linkedin" class="w-5 h-5 text-blue-600 group-hover:text-blue-700"></i>
+              </div>
+              <div class="text-center">
+                <p class="font-semibold text-gray-900 text-sm" data-i18n="contact_linkedin_label">
+                  LinkedIn
+                </p>
+                <p class="text-xs text-gray-600 group-hover:text-blue-600 transition-colors"
+                  data-i18n="contact_linkedin_view">
+                  Voir mon profil
+                </p>
+              </div>
+            </a>
+            <button type="button" class="copy-btn" data-copy="https://www.linkedin.com/in/gael-le-reun/" data-i18n-label="copy_linkedin"
+              aria-label="Copier le lien LinkedIn" title="Copier le lien LinkedIn">
+              <i data-lucide="copy" class="w-3 h-3"></i>
+            </button>
+          </div>
 
           <a href="https://github.com/Gael926/" target="_blank" rel="noopener noreferrer"
             class="group flex flex-col items-center gap-3 transition-transform duration-300 hover:-translate-y-1">

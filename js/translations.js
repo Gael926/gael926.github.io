@@ -215,6 +215,8 @@ const translations = {
     project_7_title: 'Segmentation Client Retail',
     project_7_desc: 'Pipeline non-supervis\u00e9 (RFM, UMAP, K-Means) pour segmenter <strong class="text-gray-900">1M+ transactions</strong> en personas.',
     project_7_short: 'RFM, UMAP, K-Means \u2013 1M+ transactions',
+    project_android_title: 'D\u00e9tection Malware Android',
+    project_android_desc: 'Le mod\u00e8le d\u00e9tecte-t-il des malwares jamais vus ? <strong class="text-gray-900">2,6M flux r\u00e9seau</strong>, split group\u00e9 par session, ablation de variables.',
 
     // Volunteering
     volunteer_heading: 'Engagements b\u00e9n\u00e9voles',
@@ -229,6 +231,10 @@ const translations = {
     contact_github_label: 'GitHub',
     contact_linkedin_view: 'Voir mon profil',
     contact_github_view: 'Voir mes projets',
+    copy_email: 'Copier l’adresse email',
+    copy_phone: 'Copier le numéro',
+    copy_linkedin: 'Copier le lien LinkedIn',
+    copy_done: 'Copié',
 
     // Footer
     footer_contact_title: 'Contact',
@@ -475,6 +481,8 @@ const translations = {
     project_7_title: 'Retail Customer Segmentation',
     project_7_desc: 'Unsupervised pipeline (RFM, UMAP, K-Means) to segment <strong class="text-gray-900">1M+ transactions</strong> into personas.',
     project_7_short: 'RFM, UMAP, K-Means \u2013 1M+ transactions',
+    project_android_title: 'Android Malware Detection',
+    project_android_desc: 'Does the model detect unseen malware? <strong class="text-gray-900">2.6M network flows</strong>, session-grouped splits, feature ablation.',
 
     // Volunteering
     volunteer_heading: 'Volunteer commitments',
@@ -489,6 +497,10 @@ const translations = {
     contact_github_label: 'GitHub',
     contact_linkedin_view: 'View my profile',
     contact_github_view: 'View my projects',
+    copy_email: 'Copy email address',
+    copy_phone: 'Copy phone number',
+    copy_linkedin: 'Copy LinkedIn link',
+    copy_done: 'Copied',
 
     // Footer
     footer_contact_title: 'Contact',

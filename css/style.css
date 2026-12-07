@@ -2056,3 +2056,47 @@ html[data-theme="dark"] body {
   
 
 @media (min-width: 1024px) { .editorial-year { font-size: 5rem; } }
+/* ════ COPY BUTTONS (contact) ════ */
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-2);
+  opacity: 0.45;
+  cursor: pointer;
+  transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.contact-item:hover .copy-btn,
+.copy-btn:focus-visible {
+  opacity: 0.85;
+}
+
+.copy-btn:hover {
+  opacity: 1;
+  color: var(--accent);
+  border-color: var(--accent-border);
+  background: var(--accent-subtle);
+}
+
+.copy-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.copy-btn.copied {
+  opacity: 1;
+  color: var(--green);
+}
