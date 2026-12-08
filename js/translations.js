@@ -234,6 +234,7 @@ const translations = {
     copy_email: 'Copier l’adresse email',
     copy_phone: 'Copier le numéro',
     copy_linkedin: 'Copier le lien LinkedIn',
+    copy_github: 'Copier le lien GitHub',
     copy_done: 'Copié',
 
     // Footer
@@ -500,6 +501,7 @@ const translations = {
     copy_email: 'Copy email address',
     copy_phone: 'Copy phone number',
     copy_linkedin: 'Copy LinkedIn link',
+    copy_github: 'Copy GitHub link',
     copy_done: 'Copied',
 
     // Footer
